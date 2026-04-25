@@ -1,0 +1,40 @@
+/* Global styles — agricultural / business theme on top of Bootstrap 5 */
+:root {
+  --ss-primary: #198754;
+  --ss-primary-dark: #146c43;
+  --ss-bg: #f7f9f7;
+  --ss-text: #1f2d1f;
+}
+
+html, body, #root { height: 100%; }
+body {
+  background: var(--ss-bg);
+  color: var(--ss-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.brand-text { color: var(--ss-primary); font-weight: 700; }
+.btn-primary { background: var(--ss-primary); border-color: var(--ss-primary); }
+.btn-primary:hover { background: var(--ss-primary-dark); border-color: var(--ss-primary-dark); }
+.text-primary { color: var(--ss-primary) !important; }
+.bg-primary-soft { background: rgba(25,135,84,0.08); }
+
+.sidebar {
+  min-height: 100vh;
+  background: white;
+  border-right: 1px solid #e5e7eb;
+}
+.sidebar .nav-link { color: #374151; border-radius: 8px; margin-bottom: 4px; }
+.sidebar .nav-link:hover { background: var(--ss-bg); }
+.sidebar .nav-link.active { background: var(--ss-primary); color: white !important; }
+
+.app-main { padding: 24px; }
+.card-stat { border: none; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #e8f5ee 0%, #f7f9f7 100%);
+  padding: 24px;
+}
+.auth-card { width: 100%; max-width: 420px; border: none; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
